@@ -1,0 +1,209 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2868
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="en">\
+<head>\
+<meta charset="UTF-8">\
+<meta name="viewport" content="width=device-width, initial-scale=1.0">\
+<title>BGCSM Industry Club \'97 Program Evaluation</title>\
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>\
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">\
+<style>\
+:root \{\
+  --or: #E85D26; --ol: #8FAF2A; --te: #2A9D8F; --bl: #2D6A9F;\
+  --go: #E9C46A; --pi: #F4A261; --pu: #9B72CF;\
+  --dk: #0F0F0F; --ca: #1A1A1A; --c2: #212121; --bo: #2C2C2C;\
+  --mi: #666; --li: #AAAAAA; --wh: #F0F0F0;\
+\}\
+* \{ box-sizing: border-box; margin: 0; padding: 0; \}\
+body \{ font-family: 'DM Sans', sans-serif; background: var(--dk); color: var(--wh); min-height: 100vh; \}\
+header \{ background: #080808; border-bottom: 2px solid var(--or); padding: 16px 32px; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 100; \}\
+.ht \{ font-family: 'Barlow Condensed', sans-serif; font-size: 24px; font-weight: 800; \}\
+.ht span \{ color: var(--or); \}\
+.hs \{ font-size: 11px; color: var(--mi); margin-top: 2px; \}\
+.hb \{ background: rgba(232,93,38,.15); border: 1px solid rgba(232,93,38,.3); color: var(--or); font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; padding: 6px 14px; border-radius: 6px; \}\
+nav \{ background: #080808; border-bottom: 1px solid var(--bo); padding: 0 32px; display: flex; \}\
+.tb \{ background: none; border: none; border-bottom: 2px solid transparent; color: var(--mi); font-family: 'DM Sans', sans-serif; font-size: 13px; font-weight: 600; padding: 13px 20px; cursor: pointer; transition: color .15s, border-color .15s; margin-bottom: -1px; \}\
+.tb:hover \{ color: var(--li); \}\
+.tb.on \{ color: var(--or); border-bottom-color: var(--or); \}\
+main \{ padding: 24px 32px; max-width: 1280px; margin: 0 auto; \}\
+.pan \{ display: none; animation: fi .2s ease; \}\
+.pan.on \{ display: block; \}\
+@keyframes fi \{ from \{ opacity: 0; transform: translateY(5px); \} to \{ opacity: 1; transform: translateY(0); \} \}\
+.krow \{ display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 22px; \}\
+.kc \{ background: var(--ca); border: 1px solid var(--bo); border-radius: 10px; padding: 18px 22px; transition: transform .15s; \}\
+.kc:hover \{ transform: translateY(-2px); \}\
+.kv \{ font-family: 'Barlow Condensed', sans-serif; font-size: 42px; font-weight: 800; line-height: 1; \}\
+.kl \{ font-size: 11px; color: var(--li); margin-top: 5px; text-transform: uppercase; letter-spacing: 1px; line-height: 1.4; \}\
+.g2 \{ display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 18px; \}\
+.g1 \{ margin-bottom: 18px; \}\
+.cd \{ background: var(--ca); border: 1px solid var(--bo); border-radius: 10px; padding: 22px; \}\
+.ct \{ font-family: 'Barlow Condensed', sans-serif; font-size: 12px; font-weight: 700; color: var(--or); text-transform: uppercase; letter-spacing: 2px; margin-bottom: 3px; \}\
+.cs \{ font-size: 11px; color: var(--mi); margin-bottom: 16px; \}\
+.trow \{ display: flex; gap: 8px; margin-bottom: 18px; \}\
+.tbn \{ background: var(--bo); border: none; color: var(--li); font-family: 'DM Sans', sans-serif; font-size: 12px; font-weight: 600; padding: 7px 14px; border-radius: 7px; cursor: pointer; transition: all .15s; \}\
+.tbn.on, .tbn:hover \{ background: var(--or); color: #fff; \}\
+.dl \{ display: inline-block; padding: 2px 7px; border-radius: 20px; font-size: 11px; font-weight: 700; background: rgba(143,175,42,.2); color: var(--ol); border: 1px solid rgba(143,175,42,.3); \}\
+.dlrow \{ display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; \}\
+.ins \{ background: var(--c2); border-left: 3px solid var(--go); border-radius: 0 7px 7px 0; padding: 11px 14px; font-size: 12px; color: var(--li); line-height: 1.6; margin-top: 14px; \}\
+.ins b \{ color: var(--go); \}\
+.pr \{ margin-bottom: 11px; \}\
+.plr \{ display: flex; justify-content: space-between; margin-bottom: 4px; \}\
+.pn \{ font-size: 12px; font-weight: 500; \}\
+.pt \{ background: var(--bo); border-radius: 4px; height: 8px; overflow: hidden; \}\
+.pf \{ height: 100%; border-radius: 4px; transition: width .8s cubic-bezier(.4,0,.2,1); \}\
+.sb \{ background: var(--c2); border-radius: 0 8px 8px 0; padding: 13px 15px; border-left: 3px solid var(--bo); \}\
+.sl \{ font-size: 10px; color: var(--mi); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 3px; \}\
+.sv \{ font-family: 'Barlow Condensed', sans-serif; font-size: 38px; font-weight: 800; line-height: 1; \}\
+footer \{ border-top: 1px solid var(--bo); padding: 14px 32px; text-align: center; font-size: 11px; color: var(--mi); margin-top: 16px; \}\
+@media (max-width: 860px) \{ .krow \{ grid-template-columns: 1fr 1fr; \} .g2 \{ grid-template-columns: 1fr; \} header \{ flex-direction: column; gap: 8px; align-items: flex-start; \} .hb \{ display: none; \} \}\
+</style>\
+</head>\
+<body>\
+\
+<header>\
+  <div>\
+    <div class="ht">BGCSM Industry Club <span>\'97 Program Evaluation Dashboard</span></div>\
+    <div class="hs">Spring 2026 &nbsp;\'b7&nbsp; Post-Survey n=166 &nbsp;\'b7&nbsp; Partner Survey n=135 &nbsp;\'b7&nbsp; Pre-Survey n=40</div>\
+  </div>\
+  <div class="hb">Powered by Project Evident</div>\
+</header>\
+\
+<nav>\
+  <button class="tb on" onclick="ST('overview',this)">Overview</button>\
+  <button class="tb" onclick="ST('growth',this)">Growth</button>\
+  <button class="tb" onclick="ST('skills',this)">Skills</button>\
+  <button class="tb" onclick="ST('career',this)">Career</button>\
+  <button class="tb" onclick="ST('finance',this)">Finance</button>\
+</nav>\
+\
+<main>\
+\
+<div id="tab-overview" class="pan on">\
+  <div class="krow">\
+    <div class="kc" style="border-color:rgba(232,93,38,.3)"><div class="kv" style="color:var(--or)">166</div><div class="kl">Youth Completed Post-Survey</div></div>\
+    <div class="kc" style="border-color:rgba(42,157,143,.3)"><div class="kv" style="color:var(--te)">135</div><div class="kl">Partner Survey Responses</div></div>\
+    <div class="kc" style="border-color:rgba(143,175,42,.3)"><div class="kv" style="color:var(--ol)">86%</div><div class="kl">Rated Moderate\'96Exceptional Growth</div></div>\
+    <div class="kc" style="border-color:rgba(45,106,159,.3)"><div class="kv" style="color:var(--bl)">6</div><div class="kl">Industry Clubs Represented</div></div>\
+  </div>\
+  <div class="g2">\
+    <div class="cd"><div class="ct">Youth by Industry Club</div><div class="cs">Post-survey respondents by club</div><canvas id="clubC" height="200"></canvas></div>\
+    <div class="cd"><div class="ct">Youth by Grade</div><div class="cs">Grade levels of post-survey respondents</div><canvas id="gradeC" height="200"></canvas></div>\
+  </div>\
+  <div class="g2">\
+    <div class="cd"><div class="ct">Career Goal Clarity</div><div class="cs">End-of-program: "How clear are you about your career goals?"</div><canvas id="clarC" height="190"></canvas><div class="ins"><b>89%</b> of youth ended the program feeling "somewhat" or "very clear" about their career goals.</div></div>\
+    <div class="cd"><div class="ct">Did Plans Change After IC?</div><div class="cs">"As a result of participating, have your plans after high school changed?"</div><canvas id="planC" height="190"></canvas><div class="ins"><b>45 of 164 youth (27%)</b> reported plans changed "somewhat" or "significantly."</div></div>\
+  </div>\
+</div>\
+\
+<div id="tab-growth" class="pan">\
+  <div class="trow">\
+    <button class="tbn on" id="gB1" onclick="SGV('bar')">Bar Chart</button>\
+    <button class="tbn" id="gB2" onclick="SGV('radar')">Radar View</button>\
+  </div>\
+  <div class="cd g1">\
+    <div class="ct">Partner-Assessed Growth \'97 All Capital Areas</div>\
+    <div class="cs">Partner-observed ratings on a 1\'965 scale, before program start vs. end</div>\
+    <div id="gBW"><canvas id="gBar" height="260"></canvas></div>\
+    <div id="gRW" style="display:none"><canvas id="gRad" height="320"></canvas></div>\
+    <div class="dlrow" id="dlRow"></div>\
+  </div>\
+  <div class="g2">\
+    <div class="cd"><div class="ct">Avg. Overall Growth by Club</div><div class="cs">Partner-rated overall growth score (1\'965) per club</div><canvas id="cgC" height="210"></canvas></div>\
+    <div class="cd"><div class="ct">Overall Growth Distribution</div><div class="cs">How partners rated each student's overall development (n=135)</div><canvas id="gdC" height="210"></canvas><div class="ins"><b>86%</b> of students received Moderate, Significant, or Exceptional ratings.</div></div>\
+  </div>\
+</div>\
+\
+<div id="tab-skills" class="pan">\
+  <div class="cd g1"><div class="ct">Youth Self-Reported Skills \'97 Before vs. Now</div><div class="cs">1 = Not at all skilled \uc0\u8594  5 = Extremely skilled</div><canvas id="skBar" height="250"></canvas></div>\
+  <div class="g2">\
+    <div class="cd"><div class="ct">Skill Gains Ranked</div><div class="cs">Sorted by improvement magnitude (largest first)</div><div id="skRank"></div></div>\
+    <div class="cd"><div class="ct">Skill Profile Radar</div><div class="cs">Before vs. Now \'97 full skill fingerprint</div><canvas id="skRad" height="300"></canvas></div>\
+  </div>\
+</div>\
+\
+<div id="tab-career" class="pan">\
+  <div class="cd g1"><div class="ct">Program Impact Areas \'97 Youth-Rated</div><div class="cs">To what extent did the IC help you develop in each area? (1 = Not at all \uc0\u8594  5 = A great deal)</div><canvas id="impC" height="240"></canvas></div>\
+  <div class="g2">\
+    <div class="cd"><div class="ct">Post-High School Plans</div><div class="cs">Select all that apply \'97 n=166</div><canvas id="hsC" height="210"></canvas></div>\
+    <div class="cd"><div class="ct">Career Clarity Breakdown</div><div class="cs">Post-survey responses to career goal clarity question</div><div id="clarBars"></div><div class="ins"><b>89%</b> of youth were "somewhat" or "very clear" on career goals. Only <b>4 youth (2%)</b> had no idea.</div></div>\
+  </div>\
+</div>\
+\
+<div id="tab-finance" class="pan">\
+  <div class="g2">\
+    <div class="cd"><div class="ct">Financial Awareness \'97 Rating Shift</div><div class="cs">Distribution of partner ratings before vs. after (n=135)</div><canvas id="fdC" height="235"></canvas></div>\
+    <div class="cd">\
+      <div class="ct">Financial Capital \'97 Key Findings</div><div class="cs">Partner-assessed financial awareness scores (1\'965 scale)</div>\
+      <div style="display:flex;flex-direction:column;gap:12px;margin-top:6px">\
+        <div class="sb" style="border-left-color:var(--bl)"><div class="sl">Avg. Score Before</div><div class="sv" style="color:var(--bl)">2.02</div></div>\
+        <div class="sb" style="border-left-color:var(--or)"><div class="sl">Avg. Score After</div><div class="sv" style="color:var(--or)">2.76</div></div>\
+        <div class="sb" style="border-left-color:var(--ol)"><div class="sl">Improvement</div><div class="sv" style="color:var(--ol)">+0.74</div></div>\
+      </div>\
+      <div class="ins">Financial Awareness had the <b>smallest gain</b> of all 9 areas \'97 an opportunity to deepen financial content in programming.</div>\
+    </div>\
+  </div>\
+  <div class="cd g1"><div class="ct">How Youth Used Their Earnings</div><div class="cs">Select all that apply \'97 n=166</div><canvas id="monC" height="200"></canvas><div class="ins">Youth most commonly used earnings for <b>daily expenses</b> and <b>specific purchases</b>. A meaningful share saved for <b>education/training</b>.</div></div>\
+</div>\
+\
+</main>\
+<footer>Data sources: BGCSM Industry Club Pre-Survey, Post-Survey, Program Partner Survey &amp; Membership Demographics &nbsp;\'b7&nbsp; Spring 2026</footer>\
+\
+<script>\
+Chart.defaults.color='#AAAAAA';\
+Chart.defaults.font.family="'DM Sans',sans-serif";\
+Chart.defaults.font.size=11;\
+const C=\{or:'#E85D26',ol:'#8FAF2A',te:'#2A9D8F',bl:'#2D6A9F',go:'#E9C46A',pi:'#F4A261',pu:'#9B72CF',mi:'#666',li:'#AAAAAA',wh:'#F0F0F0',bo:'#2C2C2C'\};\
+const CC=\{'Fashion':C.pu,'Mobility':C.bl,'Technology':C.te,'Sports/E-Sports':C.or,'Design':C.go,'Entertainment':C.pi\};\
+const TT=\{backgroundColor:'#252525',borderColor:'#2C2C2C',borderWidth:1,titleColor:C.wh,bodyColor:C.li,padding:10,cornerRadius:8\};\
+const GL=(a=.15)=>(\{color:`rgba(255,255,255,$\{a\})`,lineWidth:.5\});\
+const NG=()=>(\{display:false\});\
+const fmt=v=>v.toFixed(2);\
+const clubData=\{'Mobility':43,'Fashion':42,'Technology':40,'Sports/E-Sports':20,'Design':12,'Entertainment':7\};\
+const gradeData=\{'8th':2,'9th':19,'10th':35,'11th':56,'12th':46,'College':3\};\
+const clarData=\{'Very Clear':54,'Somewhat Clear':91,'Exploring':13,'No Idea':4\};\
+const planData=\{'No change':82,'Not sure':37,'Yes, somewhat':30,'Yes, significantly':15\};\
+const pBA=\{'Business\\nConf.':\{b:2.215,a:3.163,d:.948\},'Work\\nHabits':\{b:2.474,a:3.363,d:.889\},'Tech\\nSkills':\{b:2.289,a:3.422,d:1.133\},'Communication':\{b:2.674,a:3.600,d:.926\},'Teamwork':\{b:2.407,a:3.215,d:.808\},'Industry\\nKnowledge':\{b:2.111,a:3.074,d:.963\},'Financial\\nAwareness':\{b:2.022,a:2.763,d:.741\},'Stress\\nMgmt':\{b:2.637,a:3.267,d:.630\},'Self-\\nConfidence':\{b:2.748,a:3.400,d:.652\}\};\
+const sBA=\{'Resume Writing':\{b:2.283,a:3.470,d:1.187\},'Portfolio':\{b:2.241,a:3.337,d:1.096\},'Technical Skills':\{b:2.211,a:3.470,d:1.259\},'Problem-Solving':\{b:3.229,a:3.898,d:.669\},'Presentation':\{b:2.855,a:3.645,d:.790\},'Time Mgmt':\{b:2.693,a:3.530,d:.837\},'Organization':\{b:2.946,a:3.596,d:.650\}\};\
+const impData=\{'Technical Skills':3.463,'Career Planning':3.615,'Networking':3.509,'Financial Knowledge':3.631,'Self-Confidence':3.741,'Wellness/Resilience':3.671,'Leadership':3.767,'Teamwork':3.994\};\
+const hsData=\{'4-Year College':118,'Own Business':27,'Trade/Vocational':26,'2-Year College':19,'Apprenticeship':17,'Undecided':11,'Full-time Work':9\};\
+const monData=\{'Daily Expenses':75,'Specific Purchase':75,'Things I Wanted':67,'Education/Training':50,'Family Expenses':39,'Invest':18\};\
+const cgData=\{'Technology':3.469,'Mobility':3.214,'Sports/E-Sports':3.158,'Entertainment':3.077,'Fashion':3.033\};\
+const gdData=[5,14,75,31,10];\
+const gdLabels=['No Growth','Minimal','Moderate','Significant','Exceptional'];\
+const gdColors=[C.bl,'#555',C.go,C.pi,C.or];\
+const fdData=\{labels:['1\'96Very Low','2\'96Low','3\'96Moderate','4\'96High','5\'96Very High'],b:[22,68,39,6,0],a:[3,24,66,32,10]\};\
+new Chart('clubC',\{type:'bar',data:\{labels:Object.keys(clubData),datasets:[\{data:Object.values(clubData),backgroundColor:Object.keys(clubData).map(k=>CC[k]||C.mi),borderRadius:5,borderSkipped:false\}]\},options:\{indexAxis:'y',responsive:true,plugins:\{legend:\{display:false\},tooltip:TT\},scales:\{x:\{grid:GL(),border:\{display:false\},ticks:\{color:C.li\}\},y:\{grid:NG(),border:\{display:false\},ticks:\{color:C.li\}\}\}\}\});\
+new Chart('gradeC',\{type:'bar',data:\{labels:Object.keys(gradeData),datasets:[\{data:Object.values(gradeData),backgroundColor:C.te,borderRadius:6,borderSkipped:false\}]\},options:\{responsive:true,plugins:\{legend:\{display:false\},tooltip:TT\},scales:\{x:\{grid:NG(),border:\{display:false\},ticks:\{color:C.li\}\},y:\{grid:GL(),border:\{display:false\},ticks:\{color:C.li\}\}\}\}\});\
+new Chart('clarC',\{type:'doughnut',data:\{labels:Object.keys(clarData),datasets:[\{data:Object.values(clarData),backgroundColor:[C.or,C.go,C.bl,C.mi],borderColor:'#1A1A1A',borderWidth:3,hoverOffset:8\}]\},options:\{responsive:true,cutout:'60%',plugins:\{legend:\{position:'right',labels:\{color:C.li,boxWidth:11,padding:10\}\},tooltip:TT\}\}\});\
+new Chart('planC',\{type:'bar',data:\{labels:Object.keys(planData),datasets:[\{data:Object.values(planData),backgroundColor:['#555','#666',C.pi,C.or],borderRadius:6,borderSkipped:false\}]\},options:\{responsive:true,plugins:\{legend:\{display:false\},tooltip:TT\},scales:\{x:\{grid:NG(),border:\{display:false\},ticks:\{color:C.li,maxRotation:15\}\},y:\{grid:GL(),border:\{display:false\},ticks:\{color:C.li\}\}\}\}\});\
+const gK=Object.keys(pBA),gB=gK.map(k=>pBA[k].b),gA=gK.map(k=>pBA[k].a);\
+new Chart('gBar',\{type:'bar',data:\{labels:gK,datasets:[\{label:'Before',data:gB,backgroundColor:C.bl,borderRadius:4,borderSkipped:false\},\{label:'After',data:gA,backgroundColor:C.or,borderRadius:4,borderSkipped:false\}]\},options:\{responsive:true,plugins:\{legend:\{labels:\{color:C.li\}\},tooltip:TT\},scales:\{x:\{grid:NG(),border:\{display:false\},ticks:\{color:C.li\}\},y:\{min:0,max:5,grid:GL(),border:\{display:false\},ticks:\{color:C.li\}\}\}\}\});\
+new Chart('gRad',\{type:'radar',data:\{labels:gK,datasets:[\{label:'Before',data:gB,borderColor:C.bl,backgroundColor:C.bl+'44',pointBackgroundColor:C.bl\},\{label:'After',data:gA,borderColor:C.or,backgroundColor:C.or+'44',pointBackgroundColor:C.or\}]\},options:\{responsive:true,scales:\{r:\{min:0,max:5,grid:\{color:C.bo\},angleLines:\{color:C.bo\},ticks:\{backdropColor:'transparent',color:C.mi,stepSize:1\},pointLabels:\{color:C.li,font:\{size:9\}\}\}\},plugins:\{legend:\{labels:\{color:C.li\}\},tooltip:TT\}\}\});\
+const dlRow=document.getElementById('dlRow');\
+gK.forEach(k=>\{dlRow.innerHTML+=`<div style="display:flex;align-items:center;gap:5px;background:#252525;border-radius:7px;padding:4px 10px"><span style="font-size:11px;color:$\{C.li\}">$\{k.replace('\\n',' ')\}</span><span class="dl">+$\{fmt(pBA[k].d)\}</span></div>`;\});\
+const cgK=Object.keys(cgData);\
+new Chart('cgC',\{type:'bar',data:\{labels:cgK,datasets:[\{data:Object.values(cgData),backgroundColor:cgK.map(k=>CC[k]||C.mi),borderRadius:5,borderSkipped:false\}]\},options:\{indexAxis:'y',responsive:true,plugins:\{legend:\{display:false\},tooltip:TT\},scales:\{x:\{min:0,max:5,grid:GL(),border:\{display:false\},ticks:\{color:C.li\}\},y:\{grid:NG(),border:\{display:false\},ticks:\{color:C.li\}\}\}\}\});\
+new Chart('gdC',\{type:'bar',data:\{labels:gdLabels,datasets:[\{data:gdData,backgroundColor:gdColors,borderRadius:6,borderSkipped:false\}]\},options:\{responsive:true,plugins:\{legend:\{display:false\},tooltip:TT\},scales:\{x:\{grid:NG(),border:\{display:false\},ticks:\{color:C.li\}\},y:\{grid:GL(),border:\{display:false\},ticks:\{color:C.li\}\}\}\}\});\
+const sk=Object.keys(sBA),skB=sk.map(k=>sBA[k].b),skA=sk.map(k=>sBA[k].a);\
+new Chart('skBar',\{type:'bar',data:\{labels:sk,datasets:[\{label:'Before',data:skB,backgroundColor:C.bl,borderRadius:4,borderSkipped:false\},\{label:'Now',data:skA,backgroundColor:C.te,borderRadius:4,borderSkipped:false\}]\},options:\{responsive:true,plugins:\{legend:\{labels:\{color:C.li\}\},tooltip:TT\},scales:\{x:\{grid:NG(),border:\{display:false\},ticks:\{color:C.li\}\},y:\{min:0,max:5,grid:GL(),border:\{display:false\},ticks:\{color:C.li\}\}\}\}\});\
+const skRE=document.getElementById('skRank');\
+sk.slice().sort((a,b)=>sBA[b].d-sBA[a].d).forEach(k=>\{const s=sBA[k];skRE.innerHTML+=`<div class="pr"><div class="plr"><span class="pn">$\{k\}</span><div style="display:flex;align-items:center;gap:7px"><span style="font-size:11px;color:var(--mi)">$\{fmt(s.b)\} \uc0\u8594  $\{fmt(s.a)\}</span><span class="dl">+$\{fmt(s.d)\}</span></div></div><div class="pt"><div class="pf" style="width:$\{(s.a/5)*100\}%;background:var(--te)"></div></div></div>`;\});\
+new Chart('skRad',\{type:'radar',data:\{labels:sk,datasets:[\{label:'Before',data:skB,borderColor:C.bl,backgroundColor:C.bl+'44',pointBackgroundColor:C.bl\},\{label:'Now',data:skA,borderColor:C.te,backgroundColor:C.te+'44',pointBackgroundColor:C.te\}]\},options:\{responsive:true,scales:\{r:\{min:0,max:5,grid:\{color:C.bo\},angleLines:\{color:C.bo\},ticks:\{backdropColor:'transparent',color:C.mi,stepSize:1\},pointLabels:\{color:C.li,font:\{size:9\}\}\}\},plugins:\{legend:\{labels:\{color:C.li\}\},tooltip:TT\}\}\});\
+const impS=Object.entries(impData).sort((a,b)=>a[1]-b[1]);\
+new Chart('impC',\{type:'bar',data:\{labels:impS.map(d=>d[0]),datasets:[\{data:impS.map(d=>d[1]),backgroundColor:impS.map((_,i)=>`hsl($\{25+i*18\},80%,$\{55-i*2\}%)`),borderRadius:5,borderSkipped:false\}]\},options:\{indexAxis:'y',responsive:true,plugins:\{legend:\{display:false\},tooltip:TT\},scales:\{x:\{min:0,max:5,grid:GL(),border:\{display:false\},ticks:\{color:C.li\}\},y:\{grid:NG(),border:\{display:false\},ticks:\{color:C.li\}\}\}\}\});\
+new Chart('hsC',\{type:'bar',data:\{labels:Object.keys(hsData),datasets:[\{data:Object.values(hsData),backgroundColor:C.bl,borderRadius:5,borderSkipped:false\}]\},options:\{indexAxis:'y',responsive:true,plugins:\{legend:\{display:false\},tooltip:TT\},scales:\{x:\{grid:GL(),border:\{display:false\},ticks:\{color:C.li\}\},y:\{grid:NG(),border:\{display:false\},ticks:\{color:C.li\}\}\}\}\});\
+const cbEl=document.getElementById('clarBars'),cCols=[C.or,C.go,C.bl,C.mi],cTot=Object.values(clarData).reduce((a,b)=>a+b,0);\
+Object.entries(clarData).forEach(([k,v],i)=>\{const p=Math.round(v/cTot*100);cbEl.innerHTML+=`<div class="pr" style="margin-bottom:13px"><div class="plr"><span class="pn" style="color:$\{cCols[i]\};font-weight:600">$\{k\}</span><span style="font-size:12px">$\{v\} <span style="color:var(--mi)">($\{p\}%)</span></span></div><div class="pt" style="height:10px"><div class="pf" style="width:$\{p\}%;background:$\{cCols[i]\}"></div></div></div>`;\});\
+new Chart('fdC',\{type:'bar',data:\{labels:fdData.labels,datasets:[\{label:'Before',data:fdData.b,backgroundColor:C.bl,borderRadius:4,borderSkipped:false\},\{label:'After',data:fdData.a,backgroundColor:C.or,borderRadius:4,borderSkipped:false\}]\},options:\{responsive:true,plugins:\{legend:\{labels:\{color:C.li\}\},tooltip:TT\},scales:\{x:\{grid:NG(),border:\{display:false\},ticks:\{color:C.li,maxRotation:20\}\},y:\{grid:GL(),border:\{display:false\},ticks:\{color:C.li\}\}\}\}\});\
+new Chart('monC',\{type:'bar',data:\{labels:Object.keys(monData),datasets:[\{data:Object.values(monData),backgroundColor:Object.keys(monData).map((_,i)=>`hsl($\{30+i*22\},75%,55%)`),borderRadius:6,borderSkipped:false\}]\},options:\{responsive:true,plugins:\{legend:\{display:false\},tooltip:TT\},scales:\{x:\{grid:NG(),border:\{display:false\},ticks:\{color:C.li,maxRotation:15\}\},y:\{grid:GL(),border:\{display:false\},ticks:\{color:C.li\}\}\}\}\});\
+function ST(id,btn)\{document.querySelectorAll('.pan').forEach(p=>p.classList.remove('on'));document.querySelectorAll('.tb').forEach(b=>b.classList.remove('on'));document.getElementById('tab-'+id).classList.add('on');btn.classList.add('on');\}\
+function SGV(t)\{const bw=document.getElementById('gBW'),rw=document.getElementById('gRW'),b1=document.getElementById('gB1'),b2=document.getElementById('gB2');if(t==='bar')\{bw.style.display='block';rw.style.display='none';b1.classList.add('on');b2.classList.remove('on');\}else\{bw.style.display='none';rw.style.display='block';b2.classList.add('on');b1.classList.remove('on');\}\}\
+</script>\
+</body>\
+</html>}
